@@ -1,7 +1,7 @@
 # B-in-street Design Documents
-* [MVP list](https://github.com/binonguyen1090/Fullstack_Project/wiki/MVP-list)
-* [Schema](https://github.com/binonguyen1090/Fullstack_Project/wiki/schema)
-* [State Shape](https://github.com/binonguyen1090/Fullstack_Project/wiki/state-shape)
-* [Backend Routes](https://github.com/binonguyen1090/Fullstack_Project/wiki/Backend-Routes)
-* [Frontend Routes](https://github.com/binonguyen1090/Fullstack_Project/wiki/FrontEnd-routes)
+* [MVP list](https://github.com/binonguyen1090/FullStack/wiki/MVP-list)
+* [Schema](https://github.com/binonguyen1090/FullStack/wiki/Schema)
+* [State Shape](https://github.com/binonguyen1090/FullStack/wiki/Sample-Shape)
+* [Backend Routes](https://github.com/binonguyen1090/FullStack/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/binonguyen1090/FullStack/wiki/FrontEnd-routes)
 
